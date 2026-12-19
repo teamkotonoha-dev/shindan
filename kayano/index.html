@@ -45,6 +45,17 @@ ol.facts small{display:block;color:var(--sub);font-size:13px}
 .tags span{border:1.5px solid var(--ink);border-radius:6px;padding:0 10px;font-size:13px;font-weight:700}
 .who{display:flex;gap:14px;align-items:center}
 .who b{display:block}
+@media(min-width:900px){
+ .w{max-width:1040px}
+ .hero{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:center;padding:44px 0 36px}
+ .vcol{grid-column:1;grid-row:1}
+ .tcol{grid-column:2;grid-row:1}
+ .video{width:340px;max-width:none}
+ h1{font-size:34px}
+ main>section{max-width:680px;margin-left:auto;margin-right:auto}
+}
+.qcta{margin-top:22px}.qcta .btn{display:inline-block;padding:14px 28px;margin:6px 0 0}
+.qcta small{display:block;color:var(--sub);font-size:12.5px;margin-top:6px}
 footer{padding:28px 0 60px;font-size:12.5px;color:var(--sub);border-top:1px solid var(--line)}
 </style>
 </head>
@@ -52,13 +63,18 @@ footer{padding:28px 0 60px;font-size:12.5px;color:var(--sub);border-top:1px soli
 <header><div class="w">言の葉＋<span>コトノハプラス｜国分寺のホームページ制作</span></div></header>
 <main class="w">
  <div class="hero">
-  <p class="to">カヤノ鉄工株式会社　採用ご担当者様へ</p>
-  <h1>御社の採用ページを、<br><b>スマホで見てみました。</b></h1>
-  <p class="lead">募集要項の見え方で気になったところを、45秒の動画にまとめました。後半では、同じ画面を御社のサイトの言葉・写真で整えた「ビフォー・アフター」を並べています。</p>
+ <div class="vcol">
   <div class="video">
    <video id="v" src="video.mp4" autoplay muted playsinline controls preload="auto" aria-label="カヤノ鉄工株式会社様 採用ページ診断動画（45秒・音なし）"></video>
   </div>
   <p class="note">45秒・音なし</p>
+ </div>
+ <div class="tcol">
+  <p class="to">カヤノ鉄工株式会社　採用ご担当者様へ</p>
+  <h1>御社の採用ページを、<br><b>スマホで見てみました。</b></h1>
+  <p class="lead">募集要項の見え方で気になったところを、45秒の動画にまとめました。後半では、同じ画面を御社のサイトの言葉・写真で整えた「ビフォー・アフター」を並べています。</p>
+  <div class="qcta"><a class="btn main" href="https://timerex.net/s/team.kotonoha_d0ad/384f9393" target="_blank" rel="noopener" onclick="ev('booking_click')">45分の無料相談の日時を選ぶ</a><small>オンライン・売り込みはしません</small></div>
+ </div>
  </div>
 
  <section>
